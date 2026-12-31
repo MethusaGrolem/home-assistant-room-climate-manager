@@ -1,0 +1,55 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Room Climate Manager",
+        "description": "Set up one room. Add a separate integration entry for each room. A room-specific day/night target overrides the apartment default.",
+        "data": {
+          "room_name": "Room name",
+          "climate_entity": "Thermostat",
+          "window_sensors": "Window/door contact sensors",
+          "presence_entity": "Presence entity (optional)",
+          "apartment_day_temp": "Apartment day target (°C)",
+          "apartment_night_temp": "Apartment night target (°C)",
+          "room_day_temp": "Room day target override (°C, optional)",
+          "room_night_temp": "Room night target override (°C, optional)",
+          "away_temp": "Target when nobody is home (°C)",
+          "window_open_temp": "Target while a window is open (°C)",
+          "day_start": "Day starts",
+          "night_start": "Night starts"
+        }
+      }
+    },
+    "abort": {
+      "already_configured": "This thermostat is already managed."
+    },
+    "error": {
+      "same_schedule_time": "Day and night start times must be different."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Room settings",
+        "description": "Update this room's thermostat, defaults, schedule, or presence sensor.",
+        "data": {
+          "room_name": "Room name",
+          "climate_entity": "Thermostat",
+          "window_sensors": "Window/door contact sensors",
+          "presence_entity": "Presence entity (optional)",
+          "apartment_day_temp": "Apartment day target (°C)",
+          "apartment_night_temp": "Apartment night target (°C)",
+          "room_day_temp": "Room day target override (°C, optional)",
+          "room_night_temp": "Room night target override (°C, optional)",
+          "away_temp": "Target when nobody is home (°C)",
+          "window_open_temp": "Target while a window is open (°C)",
+          "day_start": "Day starts",
+          "night_start": "Night starts"
+        }
+      },
+      "error": {
+        "same_schedule_time": "Day and night start times must be different."
+      }
+    }
+  }
+}
